@@ -1,0 +1,114 @@
+# Código de los programas del libro
+
+Esta carpeta reúne los programas completos en Java de *Fundamentos de programación con Java*, extraídos directamente de los listados del libro. Cada capítulo tiene su carpeta (`capNN`) y cada programa, una subcarpeta con el nombre de la etiqueta de su listado; si un listado declara varias clases públicas, cada una está en su propio archivo. Se publica en el repositorio https://github.com/gleiston-guerrero/fundamentos-programacion-java.
+
+## Compilación
+
+Los programas compilan con Java SE 21 (versión de soporte extendido usada en el libro) y con Java SE 25; ambas versiones se verificaron el 14 de diciembre de 2026. Para compilar y ejecutar un programa, desde su subcarpeta:
+
+```
+javac -encoding UTF-8 *.java
+java NombreDeLaClasePrincipal
+```
+
+- `cap16/errorCompilacionTipos` **no compila a propósito**: ilustra un error de compilación por incompatibilidad de tipos.
+- `cap19/proyectoDAOPostgres` y `cap19/proyectoSistema` necesitan el controlador JDBC de PostgreSQL en la ruta de clases (`java -cp ".;postgresql-42.7.4.jar" SistemaVentas` en Windows) y la base de datos creada con el guion del Listado 19.2 (`proyecto-integrador/inventario.sql`). Las pruebas `PruebasServicioVentas` se ejecutan sin base de datos, con `ProductoDAOMemoria`.
+- Los programas marcados como *Maven* requieren bibliotecas externas (Spring Boot, Gson, Eclipse Paho, Tess4J) declaradas en un archivo `pom.xml`, como explica el Capítulo 17; no se compilan con `javac` solo.
+
+## Contenido
+
+| Capítulo | Carpeta | Listado | Estado |
+|---|---|---|---|
+| 1 | `cap01/programaInteresSimpleJava` | Programa para calcular el interés (Java) | compila |
+| 1 | `cap01/programaNotasJava` | Programa para procesar calificaciones (Java) | compila |
+| 5 | `cap05/javaOOCalificaciones` | Resolución orientada a objetos del problema de calificaciones en Java | compila |
+| 6 | `cap06/RegistroIngresoJavaMin` | Programa Java mínimo para registrar ingreso del personal (entrada por teclado) | compila |
+| 7 | `cap07/cap07ConsultaIA` | Consulta a un modelo de lenguaje local mediante su API (Java) | compila |
+| 8 | `cap08/promedioNValores` | Cálculo del promedio de N valores (Java) | compila |
+| 8 | `cap08/ecuacionCuadratica` | Resolución de una ecuación cuadrática (Java) | compila |
+| 8 | `cap08/ecuacionCuadraticaRI` | Resolución de una ecuación cuadrática con tratamiento de raíces complejas (Java) | compila |
+| 8 | `cap08/palindromo` | Determinación de si una palabra es palíndroma (Java) | compila |
+| 8 | `cap08/edadExacta` | Cálculo de la edad exacta a partir de la fecha de nacimiento (Java) | compila |
+| 8 | `cap08/edadExactaVP` | Cálculo de la edad exacta con las clases LocalDate y Period (Java) | compila |
+| 8 | `cap08/mcdEuclides` | Cálculo del máximo común divisor mediante el algoritmo de Euclides (Java) | compila |
+| 8 | `cap08/mcm` | Cálculo del mínimo común múltiplo (Java) | compila |
+| 12 | `cap12/listado013` | Ejercicio integrador en una sola función main (Java) | compila |
+| 12 | `cap12/IntegradorFinanzasEstadistica` | Ejercicio integrador de análisis financiero-estadístico en una sola función main (Java) | compila |
+| 12 | `cap12/IntegradorFacturacionAgua` | Facturación de consumo de agua por bloques (Java) | compila |
+| 12 | `cap12/IntegradorCajero` | Simulación de un cajero automático (Java) | compila |
+| 13 | `cap13/ejemploCompletoArreglo` | Ejemplo completo con arreglos unidimensionales (Java) | compila |
+| 13 | `cap13/listado018` | Declaración y acceso básico a una matriz (Java) | compila |
+| 13 | `cap13/listado019` | Representación conceptual de filas y columnas (Java) | compila |
+| 13 | `cap13/listado020` | Recorrido de una matriz con ciclos anidados (Java) | compila |
+| 13 | `cap13/listado021` | Definición de una estructura simple para representar un cliente (Java) | compila |
+| 13 | `cap13/listado022` | Acceso y manipulación de campos en una estructura compuesta (Java) | compila |
+| 13 | `cap13/listado023` | Validación de datos en una estructura compuesta (Java) | compila |
+| 13 | `cap13/listado024` | Análisis de ventas mensuales en Java | compila |
+| 13 | `cap13/listado025` | Matriz de ingresos por sucursal en Java | compila |
+| 13 | `cap13/listado026` | Registro de clientes en Java usando record | compila |
+| 13 | `cap13/listado027` | Archivo Cliente.java con la definición del record | compila |
+| 13 | `cap13/listado028` | Archivo SistemaClientes.java que utiliza el record Cliente | compila |
+| 13 | `cap13/listado029` | Cálculo del promedio, la varianza y la desviación estándar en Java | compila |
+| 14 | `cap14/responsabilidadUnicaMetodos` | Separación de responsabilidades en métodos simples (Java) | compila |
+| 14 | `cap14/definicionInvocacionMetodos` | Definición e invocación de métodos en Java | compila |
+| 14 | `cap14/composicionRetornos` | Composición de métodos mediante retorno de valores (Java) | compila |
+| 15 | `cap15/precondicionesPromedio` | Validación de precondiciones en un método de cálculo (Java) | compila |
+| 15 | `cap15/retornoCompuesto` | Retorno compuesto mediante un objeto de resultado (Java) | compila |
+| 15 | `cap15/documentacionMetodoJava` | Documentación técnica básica de un método en Java | compila |
+| 16 | `cap16/cajaNegraClasificacion` | Prueba básica de caja negra para un método de clasificación (Java) | compila |
+| 16 | `cap16/seguimientoFlujoInterno` | Seguimiento del flujo interno mediante trazas temporales (Java) | compila |
+| 16 | `cap16/errorCompilacionTipos` | Ejemplo de error de compilación por incompatibilidad de tipos (Java) | no compila (intencional) |
+| 16 | `cap16/errorEjecucionRango` | Ejemplo de error de ejecución por acceso fuera de rango (Java) | compila |
+| 16 | `cap16/errorLogicoPromedio` | Ejemplo de error lógico en el cálculo de un promedio (Java) | compila |
+| 16 | `cap16/refactorizacionSinAlterar` | Refactorización sin alterar el comportamiento observable (Java) | compila |
+| 16 | `cap16/eliminacionDuplicacion` | Eliminación de duplicación mediante extracción de método (Java) | compila |
+| 17 | `cap17/secuenciaIntegracionJava` | Secuencia básica de integración en una aplicación académica (Java) | compila |
+| 17 | `cap17/coordinacionModulosJava` | Coordinación entre módulos mediante una entidad compartida (Java) | compila |
+| 17 | `cap17/validacionComportamientoConjunto` | Validación del comportamiento conjunto en una aplicación integrada (Java) | compila |
+| 17 | `cap17/separacionLogicaDatos` | Separación entre datos de una entidad y lógica de procesamiento (Java) | compila |
+| 17 | `cap17/pasoColeccionesJava` | Paso de colecciones entre módulos de una aplicación (Java) | compila |
+| 17 | `cap17/persistenciaBasicaJava` | Persistencia básica de registros en un archivo de texto (Java) | compila |
+| 17 | `cap17/mutabilidadControladaJava` | Mutabilidad controlada en una entidad compartida (Java) | compila |
+| 17 | `cap17/integridadCompartidaJava` | Validación de integridad sobre datos compartidos (Java) | compila |
+| 17 | `cap17/registroConsultaJava` | Registro y consulta de datos en una miniaplicación Java | compila |
+| 17 | `cap17/procesamientoModularJava` | Procesamiento modular de información en una colección (Java) | compila |
+| 17 | `cap17/consolidacionResultadosJava` | Consolidación de resultados en una miniaplicación integrada (Java) | compila |
+| 17 | `cap17/javaProcesaJsonCalificaciones` | Programa en Java que lee el archivo JSON, procesa los datos y presenta resultados | Maven |
+| 17 | `cap17/javaPostgreSQLCalificaciones` | Programa en Java que consulta PostgreSQL y procesa las calificaciones recuperadas | compila |
+| 17 | `cap17/javaModeloCalificacionWs` | Modelo Java para representar los registros de la tabla calificaciones | compila |
+| 17 | `cap17/javaRepositorioCalificacionWs` | Repositorio Java con JdbcTemplate para la tabla calificaciones | Maven |
+| 17 | `cap17/javaServicioCalificacionWs` | Servicio Java para recuperar calificaciones y construir un resumen | Maven |
+| 17 | `cap17/javaControladorCalificacionWs` | Controlador REST en Java para exponer las calificaciones mediante HTTP | Maven |
+| 17 | `cap17/javaAplicacionPrincipalWs` | Clase principal para iniciar el servicio web en Java | Maven |
+| 17 | `cap17/javaModeloEventoMqtt` | Modelo Java del evento de calificación publicado mediante MQTT | compila |
+| 17 | `cap17/javaRepositorioEventoMqtt` | Repositorio Java que recupera calificaciones desde PostgreSQL para publicarlas como eventos | Maven |
+| 17 | `cap17/javaPublicadorMqtt` | Publicador Java que envía eventos de calificaciones al broker MQTT | Maven |
+| 17 | `cap17/mainExamenApi` | Clase principal para iniciar la API de procesamiento de exámenes (Java) | Maven |
+| 17 | `cap17/javaStudentData` | Clase StudentData para almacenar los datos reconocidos del examen (Java) | Maven |
+| 17 | `cap17/javaExamResponse` | Clase ExamResponse para representar la respuesta final de la API (Java) | Maven |
+| 17 | `cap17/javaAnswerKeyService` | Servicio Java para almacenar claves de corrección y asignaturas | Maven |
+| 17 | `cap17/javaOcrService` | Servicio Java para ejecutar OCR sobre la imagen del examen | Maven |
+| 17 | `cap17/javaTextParsingUtil` | Utilidad Java para extraer campos del texto reconocido del examen | Maven |
+| 17 | `cap17/javaExamProcessingService` | Servicio principal Java para procesar la imagen, extraer datos y calcular la nota | Maven |
+| 17 | `cap17/javaExamController` | Controlador REST Java para recibir la imagen y devolver el resultado del examen | Maven |
+| 17 | `cap17/cap17ServicioIA` | Servicio de IA como componente intercambiable (Java) | compila |
+| 18 | `cap18/adivinarNumero` | Juego de consola: adivinar el número (Java) | compila |
+| 18 | `cap18/piedraPapelTijera` | Juego de consola: piedra, papel o tijera (Java) | compila |
+| 18 | `cap18/parOImpar` | Juego de consola: par o impar (Java) | compila |
+| 18 | `cap18/caraOCruz` | Juego de consola: cara o cruz (Java) | compila |
+| 18 | `cap18/dados` | Juego de consola: dados (Java) | compila |
+| 18 | `cap18/generadorPalabrasAhorcado` | Generador del archivo de palabras para el ahorcado (Java) | compila |
+| 18 | `cap18/ahorcado` | Juego de consola: el ahorcado (Java) | compila |
+| 18 | `cap18/tresEnRaya` | Juego de consola: tres en raya con puntuaciones persistentes (Java) | compila |
+| 18 | `cap18/damas` | Juego de consola: damas con puntuaciones persistentes (Java) | compila |
+| 19 | `cap19/proyectoProducto` | Clase Producto del sistema de inventario y ventas (Java) | compila |
+| 19 | `cap19/proyectoDAO` | Interfaz ProductoDAO de acceso a datos (Java) | compila |
+| 19 | `cap19/proyectoDAOPostgres` | Implementación de ProductoDAO para PostgreSQL con JDBC (Java) | compila |
+| 19 | `cap19/proyectoServicio` | Clase ServicioVentas con las reglas del negocio (Java) | compila |
+| 19 | `cap19/proyectoVista` | Clase VistaConsola, responsable de la entrada y la salida (Java) | compila |
+| 19 | `cap19/proyectoControlador` | Clase ControladorVentas, que coordina la vista con el modelo (Java) | compila |
+| 19 | `cap19/proyectoSistema` | Clase SistemaVentas, que ensambla el sistema (Java) | compila |
+| 19 | `cap19/proyectoDAOMemoria` | Implementación en memoria de ProductoDAO para las pruebas (Java) | compila |
+| 19 | `cap19/proyectoPruebas` | Pruebas automatizadas de las reglas del negocio (Java) | compila |
+
+Resumen: 75 programas compilan, 15 requieren Maven y 1 no compila de forma intencional.
