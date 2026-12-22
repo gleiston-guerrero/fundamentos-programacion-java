@@ -32,6 +32,8 @@ java NombreDeLaClasePrincipal
 | 8 | `cap08/edadExactaVP` | Cálculo de la edad exacta con las clases LocalDate y Period (Java) | compila |
 | 8 | `cap08/mcdEuclides` | Cálculo del máximo común divisor mediante el algoritmo de Euclides (Java) | compila |
 | 8 | `cap08/mcm` | Cálculo del mínimo común múltiplo (Java) | compila |
+| 10 | `cap10/cap10-multaBiblioteca` | Multa por retraso con selección simple, doble, encadenada y anidada (Java) | compila |
+| 10 | `cap10/cap10-tarifaEnvio` | Tarifa de envío por zona con una expresión switch (Java) | compila |
 | 12 | `cap12/listado013` | Ejercicio integrador en una sola función main (Java) | compila |
 | 12 | `cap12/IntegradorFinanzasEstadistica` | Ejercicio integrador de análisis financiero-estadístico en una sola función main (Java) | compila |
 | 12 | `cap12/IntegradorFacturacionAgua` | Facturación de consumo de agua por bloques (Java) | compila |
@@ -111,4 +113,4 @@ java NombreDeLaClasePrincipal
 | 19 | `cap19/proyectoDAOMemoria` | Implementación en memoria de ProductoDAO para las pruebas (Java) | compila |
 | 19 | `cap19/proyectoPruebas` | Pruebas automatizadas de las reglas del negocio (Java) | compila |
 
-Resumen: 75 programas compilan, 15 requieren Maven y 1 no compila de forma intencional.
+Resumen: 77 programas compilan, 15 requieren Maven y 1 no compila de forma intencional.
