@@ -49,20 +49,19 @@ public class EdadExacta {
 					&& diaNacimiento > diaActual)) {
 			System.out.println("La fecha de nacimiento es incorrecta.");
 		} else {
-			if (mesNacimiento > mesActual) {
-				anios = anioActual - anioNacimiento - 1;
-				meses = mesActual + 12 - mesNacimiento;
-			} else {
-				anios = anioActual - anioNacimiento;
-				meses = mesActual - mesNacimiento;
-			}
+			anios = anioActual - anioNacimiento;
+			meses = mesActual - mesNacimiento;
+			dias = diaActual - diaNacimiento;
 			
 			// Día aún no alcanzado: se toma prestado un mes de 30 días
-			if (diaNacimiento > diaActual) {
+			if (dias < 0) {
+				dias = dias + 30;
 				meses = meses - 1;
-				dias = diaActual + 30 - diaNacimiento;
-			} else {
-				dias = diaActual - diaNacimiento;
+			}
+			// Mes aún no alcanzado: se toma prestado un año
+			if (meses < 0) {
+				meses = meses + 12;
+				anios = anios - 1;
 			}
 			
 			System.out.println("Edad exacta:");

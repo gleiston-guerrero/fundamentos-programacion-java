@@ -4,7 +4,7 @@ Esta carpeta reúne los programas completos en Java de *Fundamentos de programac
 
 ## Compilación
 
-Los programas compilan con Java SE 21 (versión de soporte extendido usada en el libro) y con Java SE 25; ambas versiones se verificaron el 14 de diciembre de 2026. Para compilar y ejecutar un programa, desde su subcarpeta:
+Los programas compilan con Java SE 21 (versión de soporte extendido usada en el libro) y con Java SE 25; ambas versiones se verificaron el 14 de diciembre de 2026; los programas del capítulo 21, añadidos el 23 de diciembre, se verificaron con Java 21. Para compilar y ejecutar un programa, desde su subcarpeta:
 
 ```
 javac -encoding UTF-8 *.java
@@ -13,6 +13,7 @@ java NombreDeLaClasePrincipal
 
 - `cap16/errorCompilacionTipos` **no compila a propósito**: ilustra un error de compilación por incompatibilidad de tipos.
 - `cap19/proyectoDAOPostgres` y `cap19/proyectoSistema` necesitan el controlador JDBC de PostgreSQL en la ruta de clases (`java -cp ".;postgresql-42.7.4.jar" SistemaVentas` en Windows) y la base de datos creada con el guion del Listado 19.2 (`proyecto-integrador/inventario.sql`). Las pruebas `PruebasServicioVentas` se ejecutan sin base de datos, con `ProductoDAOMemoria`.
+- `cap21/prestamoEquipos` necesita el mismo controlador para ejecutarse, una base de datos llamada `prestamos` creada con `prestamos.sql` y las variables de entorno `PRESTAMOS_USUARIO` y `PRESTAMOS_CLAVE`. `cap21/conciliacionPagos` se ejecuta en su propia carpeta, donde están `facturas.csv` y `banco.csv`.
 - Los programas marcados como *Maven* requieren bibliotecas externas (Spring Boot, Gson, Eclipse Paho, Tess4J) declaradas en un archivo `pom.xml`, como explica el Capítulo 17; no se compilan con `javac` solo.
 
 ## Contenido
@@ -112,5 +113,23 @@ java NombreDeLaClasePrincipal
 | 19 | `cap19/proyectoSistema` | Clase SistemaVentas, que ensambla el sistema (Java) | compila |
 | 19 | `cap19/proyectoDAOMemoria` | Implementación en memoria de ProductoDAO para las pruebas (Java) | compila |
 | 19 | `cap19/proyectoPruebas` | Pruebas automatizadas de las reglas del negocio (Java) | compila |
+| 21 | `cap21/repartoCuenta` | Ejercicio 1: reparto exacto de una cuenta entre varias personas (Java) | compila |
+| 21 | `cap21/tarifaEstacionamiento` | Ejercicio 2: tarifa de estacionamiento con gracia, fracciones y tope diario (Java) | compila |
+| 21 | `cap21/validadorIsbn` | Ejercicio 3: validación del dígito de control de un ISBN (Java) | compila |
+| 21 | `cap21/tablaAmortizacion` | Ejercicio 4: tabla de pagos de un préstamo con cuota fija (Java) | compila |
+| 21 | `cap21/tramaSensor` | Ejercicio 5: decodificación de una trama de 16 bits (Java) | compila |
+| 21 | `cap21/compresionSeries` | Ejercicio 6: compresión y recuperación de un texto por longitud de series (Java) | compila |
+| 21 | `cap21/frecuenciaPalabras` | Ejercicio 7: recuento de las palabras más frecuentes de un texto (Java) | compila |
+| 21 | `cap21/verificadorDelimitadores` | Ejercicio 8: comprobación de delimitadores mediante una pila (Java) | compila |
+| 21 | `cap21/asientosContiguos` | Ejercicio 9: búsqueda de asientos contiguos cercanos al centro (Java) | compila |
+| 21 | `cap21/informeParadigmas` | Ejercicio 10: informe de ventas en tres paradigmas (Java) | compila |
+| 21 | `cap21/certificadoAsistencia` | Ejercicio 11: método recibido con defectos y versión corregida (Java) | compila |
+| 21 | `cap21/simulacionCajas` | Ejercicio 12: simulación de la espera según el número de cajas (Java) | compila |
+| 21 | `cap21/evaluadorExpresiones` | Ejercicio 13: evaluador de expresiones aritméticas con dos pilas y sus pruebas (Java) | compila |
+| 21 | `cap21/conciliacionPagos` | Ejercicio 14: conciliación de facturas y pagos leídos de archivos (Java) | compila |
+| 21 | `cap21/planificadorTareas` | Ejercicio 15: planificación de tareas con orden topológico y camino crítico (Java) | compila |
+| 21 | `cap21/servicioPedidos` | Ejercicio 16: servicio web de consulta de pedidos y su cliente (Java) | compila |
+| 21 | `cap21/prestamoEquipos` | Ejercicio 17: préstamo de equipos con transacciones en PostgreSQL y sus pruebas (Java) | compila |
+| 21 | `cap21/reservasSalas` | Ejercicio 18: sistema de reservas de salas y sus pruebas (Java) | compila |
 
-Resumen: 77 programas compilan, 15 requieren Maven y 1 no compila de forma intencional.
+Resumen: 95 programas compilan, 15 requieren Maven y 1 no compila de forma intencional.

@@ -12,8 +12,15 @@ public class MCD {
 		System.out.print("Digite el primer número: ");
 		num1 = entrada.nextInt();
 		
-		System.out.print("Digite el segundo número: ");
+		System.out.print("Ingrese el segundo valor: ");
 		num2 = entrada.nextInt();
+		
+		if (num1 < 0) {
+			num1 = Math.abs(num1);
+		}
+		if (num2 < 0) {
+			num2 = Math.abs(num2);
+		}
 		
 		if (num1 < num2) {
 			aux = num1;   // sin aux se perdería num1
@@ -21,7 +28,7 @@ public class MCD {
 			num2 = aux;
 		}
 		
-		while (num2 != 0) {
+		while (num2 > 0) {
 			resto = num1 % num2;
 			num1 = num2;
 			num2 = resto;
