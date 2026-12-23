@@ -13,6 +13,7 @@ public class VerificadorDelimitadores {
 	}
 
 	static String verificar(String texto) {
+		// ArrayDeque como pila: push apila y pop toma la última
 		Deque<Apertura> pendientes = new ArrayDeque<>();
 		for (int i = 0; i < texto.length(); i++) {
 			char c = texto.charAt(i);
@@ -30,6 +31,7 @@ public class VerificadorDelimitadores {
 				}
 			}
 		}
+		// si quedan aperturas en la pila, alguna no se cerró
 		if (!pendientes.isEmpty()) {
 			Apertura ultima = pendientes.peek();
 			return "Posición " + ultima.posicion() + ": " + ultima.simbolo()

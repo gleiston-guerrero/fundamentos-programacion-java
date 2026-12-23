@@ -10,6 +10,7 @@ public class FrecuenciaPalabras {
 
 	static Map<String, Integer> contar(String texto) {
 		Map<String, Integer> conteo = new HashMap<>();
+		// Locale.ROOT: igual resultado en cualquier idioma del equipo
 		String minusculas = texto.toLowerCase(Locale.ROOT);
 		// \\P{L}+ separa por todo lo que no sea una letra, con o sin tilde
 		for (String palabra : minusculas.split("\\P{L}+")) {

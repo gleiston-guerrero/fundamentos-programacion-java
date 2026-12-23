@@ -4,6 +4,7 @@ import java.util.Scanner;
 public class TarifaEstacionamiento {
 	static final int MINUTOS_GRACIA = 15;
 	static final int MINUTOS_DIA = 24 * 60;
+	// importes en centavos enteros: sin errores de redondeo
 	static final int CENTAVOS_HORA = 150;
 	static final int CENTAVOS_TOPE_DIA = 1200;
 

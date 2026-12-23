@@ -31,6 +31,7 @@ public class TablaAmortizacion {
 		System.out.printf("%4s %10s %10s %10s %10s%n",
 				"Mes", "Cuota", "Interés", "Capital", "Saldo");
 		for (int mes = 1; mes <= meses; mes++) {
+			// interés sobre el saldo pendiente, no sobre el capital
 			BigDecimal interes = centavos(saldo.multiply(tasa));
 			if (mes == meses) {  // la última cuota absorbe el redondeo
 				cuota = saldo.add(interes);
