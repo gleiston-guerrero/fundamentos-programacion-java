@@ -36,6 +36,7 @@ public class IngresosSucursal {
 		
 		// Cálculo de totales por fila (sucursal)
 		for (int i = 0; i < filas; i++) {
+			// se reinicia en cada sucursal para no arrastrar la suma anterior
 			double sumaFila = 0;
 			for (int j = 0; j < columnas; j++) {
 				sumaFila += ingresos[i][j];

@@ -1,6 +1,7 @@
 import java.util.ArrayList;
 
 record NotaCurso(String estudiante, double nota) {}
+// el record crea los atributos finales y sus métodos de acceso
 public class IntegridadNotas {
 	
 	// Regla única de integridad para todas las notas
