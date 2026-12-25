@@ -28,6 +28,7 @@ public class MCD {
 			num2 = aux;
 		}
 		
+		// cada vuelta reemplaza (num1, num2) por (num2, resto)
 		while (num2 > 0) {
 			resto = num1 % num2;
 			num1 = num2;

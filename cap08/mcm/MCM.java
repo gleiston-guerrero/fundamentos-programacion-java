@@ -1,5 +1,6 @@
 import java.util.Scanner;
 public class MCM {
+	// procedimiento auxiliar basado en el algoritmo de Euclides
 	public static int calcularMCD(int a, int b) {  // recibe copias
 		int resto;
 		while (b != 0) {
@@ -19,6 +20,7 @@ public class MCM {
 		a = entrada.nextInt();
 		System.out.print("Digite el segundo número: ");
 		b = entrada.nextInt();
+		// si alguno es cero, el MCM es 0 sin más operaciones
 		if (a == 0 || b == 0) {
 			mcm = 0;
 		} else {
