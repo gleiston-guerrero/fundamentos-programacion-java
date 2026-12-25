@@ -64,6 +64,7 @@ public class EdadExacta {
 				anios = anios - 1;
 			}
 			
+			// Mostrar el resultado en años, meses y días
 			System.out.println("Edad exacta:");
 			System.out.println("Anios: " + anios);
 			System.out.println("Meses: " + meses);
