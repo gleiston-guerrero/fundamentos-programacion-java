@@ -25,7 +25,7 @@ class ClienteValidado {
 public class ValidacionCliente {
 	public static void main(String[] args) {
 		ClienteValidado c = new ClienteValidado();
-		c.nombre = "Carlos Pérez";
+		c.nombre = "Carlos Pérez";   // atributo sin validación
 		// Intento de asignación inválida
 		c.setEdad(-5);       // Genera error
 		c.setSaldo(1500.0);  // Correcto

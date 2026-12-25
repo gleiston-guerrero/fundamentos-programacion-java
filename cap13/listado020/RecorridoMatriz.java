@@ -1,6 +1,7 @@
 public class RecorridoMatriz {
 	public static void main(String[] args) {
 		
+		// Matriz de 3 x 3 inicializada fila por fila
 		int[][] matriz = {
 			{1, 2, 3},
 			{4, 5, 6},
