@@ -3,7 +3,7 @@ class ClienteValidado {
 	int edad;
 	double saldo;
 	
-	// Asigna la edad solo si es válida; si no lo es, la rechaza y la edad conserva su valor anterior
+	// Asigna la edad solo si es válida; si no, conserva la anterior
 	void setEdad(int edad) {
 		if (edad >= 0 && edad <= 120) {
 			this.edad = edad;
