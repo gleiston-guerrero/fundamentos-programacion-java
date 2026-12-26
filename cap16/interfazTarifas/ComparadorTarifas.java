@@ -11,6 +11,7 @@ public class ComparadorTarifas {
 		PoliticaTarifa diaria = new TarifaConTope(normal,
 			new BigDecimal("6.00"));
 
+		// la misma llamada se comporta según la política recibida
 		mostrar("Normal", normal, 90);
 		mostrar("Diaria", diaria, 90);
 		mostrar("Normal", normal, 200);

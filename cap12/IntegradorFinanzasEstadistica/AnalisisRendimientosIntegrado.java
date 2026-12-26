@@ -252,7 +252,7 @@ public class AnalisisRendimientosIntegrado {
 						System.out.println("Periodo " + i);
 					}
 					break;
-				case 9: // activa la bandera que termina el ciclo do-while
+				case 9:
 					salir = true;
 					System.out.println("Fin del programa.");
 					break;

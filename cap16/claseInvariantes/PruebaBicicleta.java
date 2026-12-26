@@ -10,6 +10,7 @@ public class PruebaBicicleta {
 		System.out.println("B-01 recorrió " + b1.getKilometros() + " km");
 		System.out.println("Registradas: " + Bicicleta.getRegistradas());
 
+		// recibir sin una entrega previa lanza IllegalStateException
 		try {
 			b2.recibir(3.0);             // nadie la había retirado
 		} catch (IllegalStateException e) {

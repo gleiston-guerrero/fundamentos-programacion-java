@@ -6,7 +6,7 @@ public class MatrizBasica {
 		
 		// Asignación de valores a posiciones específicas
 		matriz[0][0] = 10;
-		matriz[1][2] = 25;   // segunda fila, tercera columna
+		matriz[1][2] = 25;
 		matriz[2][1] = 40;
 		
 		// Acceso a un elemento de la matriz
