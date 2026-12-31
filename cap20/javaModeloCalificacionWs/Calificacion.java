@@ -1,3 +1,5 @@
+package calificaciones;
+
 public class Calificacion {
 	private int id;  // private: solo accesible desde la clase
 	private String nombre;

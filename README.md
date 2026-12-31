@@ -17,12 +17,24 @@ El código de este repositorio se distribuye con la licencia MIT: puede usarse, 
 
 ## Compilación
 
-Los programas compilan con Java SE 21 (versión de soporte extendido usada en el libro) y con Java SE 25; los programas de los capítulos 17, 18 y 24, los recursivos del 15, el proyecto `cap19/pruebasJUnit` y once programas de los capítulos 11 y 12 se verificaron con Java 21. Los diez proyectos Maven del capítulo 25 se compilan para Java 21; los dos de la Sección 25.2 se verificaron con el JDK 21 y los otros ocho, con el JDK 25 (`mvn test`; las ventanas JavaFX se abren con `mvn javafx:run`); sus carpetas `target/` no se versionan. `FormularioMinutos` (archivos `.java` y `.form`) necesita el complemento Swing UI Designer y solo funciona ejecutado desde IntelliJ IDEA; `VentanaMinutos` funciona también con Maven. Para compilar y ejecutar un programa, desde su subcarpeta:
+El libro usa Java SE 25. Todos los programas se compilaron con el JDK 25, y las pruebas de los proyectos Maven pasan con él. También funcionan con Java SE 21, la versión de soporte prolongado anterior, salvo estos tres:
+
+| Carpeta | Forma que Java 21 no admite | Equivalente en Java 21 |
+|---|---|---|
+| `cap07/programaCompacto` | `void main()` sin clase, `IO.println` e `IO.readln` (Java 25) | Clase con `public static void main(String[] args)`, `System.out.println` y `Scanner` |
+| `cap17/variablesSinNombre` | Variable sin nombre, `_` (Java 22), en un programa compacto (Java 25) | Un nombre cualquiera, como `ignorada`, dentro de una clase con sus `import` |
+| `cap18/antesDeSuper` | Instrucciones antes de `super(...)` (Java 25) | Método estático que comprueba los datos y devuelve el argumento de `super` |
+
+Los archivos `pom.xml` están preparados para Java 25. Para usarlos con el JDK 21 se escribe 21 en lugar de 25 en `maven.compiler.release` (o en `java.version`, en los proyectos con Spring Boot) y, en los proyectos con JavaFX, `21.0.13` en lugar de `25.0.5.1`, porque JavaFX 25 exige un JDK 23 o posterior. Con esos cambios, las 37 pruebas pasan también con el JDK 21.
+
+Las pruebas se ejecutan con `mvn test` y las ventanas JavaFX se abren con `mvn javafx:run`. Al abrir una ventana, las versiones recientes de Java pueden mostrar en la consola una advertencia sobre el acceso a métodos nativos (`--enable-native-access`), que no impide usar el programa. Las carpetas `target/` no se versionan. `FormularioMinutos` (archivos `.java` y `.form`) necesita el complemento Swing UI Designer y solo funciona ejecutado desde IntelliJ IDEA; `VentanaMinutos` funciona también con Maven. Para compilar y ejecutar un programa, desde su subcarpeta:
 
 ```
 javac -encoding UTF-8 *.java
 java NombreDeLaClasePrincipal
 ```
+
+Para ejecutar un programa compacto basta la orden `java` seguida del nombre del archivo, por ejemplo `java IngresoCompacto.java`, sin compilarlo antes.
 
 Diez carpetas contienen clases que dependen de otras y no compilan solas. En PowerShell, desde esta carpeta:
 
@@ -44,7 +56,7 @@ java -cp salida/cap23 PruebasServicioVentas
 - `cap17/lecturaArchivo` y `cap17/donacionesAlimentos` leen un archivo de texto (`notas.txt` y `donaciones.txt`) que está en su propia carpeta y deben ejecutarse desde ella. `cap15/tamanoCarpeta` mide una carpeta llamada `documentos`, que el lector crea o cambia por otra.
 - `cap17/propagacionExcepcion` termina con una excepción a propósito, para mostrar la traza de pila.
 - `cap19/pruebasJUnit` es un proyecto Maven con diez pruebas; se ejecutan con `mvn test` desde su carpeta.
-- Los programas marcados como *Maven* requieren bibliotecas externas (Spring Boot, Gson, Eclipse Paho, Tess4J, FlatLaf, JavaFX, H2, JUnit) declaradas en un archivo `pom.xml`, como explica el Capítulo 20 del libro; no se compilan con `javac` solo. Cada proyecto del capítulo 25 tiene su propio `pom.xml`. Los del capítulo 20 se reparten en cuatro proyectos, que se compilan desde `cap20` con `mvn -f pom-json.xml compile`, `mvn -f pom-servicio-web.xml compile`, `mvn -f pom-mqtt.xml compile` y `mvn -f pom-examenes.xml compile`. Estos archivos sirven para compilar los listados tal como aparecen en el libro; para poner en marcha los servicios hacen falta la base de datos, el broker MQTT o Tesseract, según el caso, y seguir los pasos del capítulo.
+- Los programas marcados como *Maven* requieren bibliotecas externas (Spring Boot, Gson, Eclipse Paho, Tess4J, FlatLaf, JavaFX, H2, JUnit) declaradas en un archivo `pom.xml`, como explica el Capítulo 20 del libro; no se compilan con `javac` solo. Cada proyecto del capítulo 25 tiene su propio `pom.xml`. Los del capítulo 20 se reparten en cuatro proyectos, que se compilan desde `cap20` con `mvn -f pom-json.xml compile`, `mvn -f pom-servicio-web.xml compile`, `mvn -f pom-mqtt.xml compile` y `mvn -f pom-examenes.xml compile`. Estos archivos sirven para compilar los listados tal como aparecen en el libro; para poner en marcha los servicios hacen falta la base de datos, el broker MQTT o Tesseract, según el caso, y seguir los pasos del capítulo. El servicio web de calificaciones usa el paquete `calificaciones`: en un proyecto propio, sus clases van en `src/main/java/calificaciones`.
 
 ## Contenido
 
@@ -54,6 +66,7 @@ java -cp salida/cap23 PruebasServicioVentas
 | 1 | `cap01/programaNotasJava` | Programa para procesar calificaciones (Java) | compila |
 | 6 | `cap06/javaOOCalificaciones` | Resolución orientada a objetos del problema de calificaciones en Java | compila |
 | 7 | `cap07/programaMinimoJava` | Programa mínimo: minutos de tardanza sobre la tolerancia (Java) | compila |
+| 7 | `cap07/programaCompacto` | Programa mínimo en forma compacta, para Java 25 (Java) | compila; necesita Java 25 |
 | 8 | `cap08/ShadowingEjemplo` | Sombreado de un atributo de clase por una variable local (Java) | compila |
 | 8 | `cap08/cap07ConsultaIA` | Consulta a un modelo de lenguaje local mediante su API (Java) | compila |
 | 9 | `cap09/promedioNValores` | Cálculo del promedio de N valores (Java) | compila |
@@ -114,11 +127,13 @@ java -cp salida/cap23 PruebasServicioVentas
 | 17 | `cap17/conteoPedidos` | Suma por categoría con un mapa (Java) | compila |
 | 17 | `cap17/ordenamientoVector` | Ordenamiento de un vector y Arrays.sort (Java) | compila |
 | 17 | `cap17/ordenCalificaciones` | Ordenamiento por uno y dos criterios (Java) | compila |
+| 17 | `cap17/variablesSinNombre` | Agrupación de lecturas con variables sin nombre, para Java 25 (Java) | compila; necesita Java 25 |
 | 17 | `cap17/donacionesAlimentos` | Registro de donaciones: tres archivos (Java) | compila |
 | 18 | `cap18/claseInvariantes` | Clase Bicicleta con estado protegido (Java) | compila |
 | 18 | `cap18/igualdadObjetos` | Igualdad de socios según su documento (Java) | compila |
 | 18 | `cap18/relacionesObjetos` | Estación compuesta de anclajes que alojan bicicletas (Java) | compila |
 | 18 | `cap18/herenciaBicicletas` | Bicicleta eléctrica como subclase de Bicicleta (Java) | compila |
+| 18 | `cap18/antesDeSuper` | Bicicleta de carga que comprueba sus datos antes de llamar a super, para Java 25 (Java) | compila; necesita Java 25 |
 | 18 | `cap18/composicionHerencia` | Registro que contiene un conjunto y delega en él (Java) | compila |
 | 18 | `cap18/interfazTarifas` | Interfaz de tarifas y dos implementaciones (Java) | compila |
 | 18 | `cap18/claseAbstracta` | Clase abstracta con la estructura común de los informes (Java) | compila |
@@ -209,4 +224,4 @@ java -cp salida/cap23 PruebasServicioVentas
 | 25 | `cap25/reservasVentana` | Ejercicio 7: ventana para el sistema de reservas de salas con JavaFX (Java) | Maven |
 | 25 | `cap25/tallerReparaciones` | Ejercicio 8: taller de reparaciones con Swing, FlatLaf y H2 (Java) | Maven |
 
-Resumen: 119 programas compilan, 26 requieren Maven y 1 no compila de forma intencional.
+Resumen: 134 programas compilan con `javac`, 26 requieren Maven y 1 no compila de forma intencional.
