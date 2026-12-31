@@ -1,0 +1,26 @@
+.columna {
+	-fx-background-color: #DFE7F0;
+	-fx-background-radius: 14;
+	-fx-padding: 14;
+	-fx-pref-width: 250;
+	-fx-min-height: 330;
+}
+.sobre { -fx-background-color: #FDE8D0; }
+
+.ficha {
+	-fx-background-color: white;
+	-fx-background-radius: 8;
+	-fx-border-width: 0 0 0 5;
+	-fx-padding: 14 12;
+	-fx-max-width: Infinity;
+	-fx-wrap-text: true;
+	-fx-cursor: hand;
+	-fx-effect: dropshadow(gaussian, #00336630, 8, 0, 0, 2);
+}
+.ficha:focused {
+	-fx-background-color: -azul, #FFF6EC;
+	-fx-background-insets: 0, 2;
+}
+.pendiente { -fx-border-color: #8796A8; }
+.en_curso { -fx-border-color: -naranja; }
+.terminada { -fx-border-color: #2E7D4F; }

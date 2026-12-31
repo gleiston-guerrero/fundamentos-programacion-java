@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+gastos.csv
+reservas.csv
+reservas.tmp

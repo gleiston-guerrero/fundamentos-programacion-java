@@ -1,0 +1,9 @@
+.hora { -fx-stroke: #C9D6E4; }
+.reserva {
+	-fx-background-color: -naranja, #FDE8D0;
+	-fx-background-insets: 0, 0 0 0 5;
+	-fx-background-radius: 6;
+	-fx-text-fill: -azul;
+	-fx-font-weight: bold;
+	-fx-padding: 0 12;
+}

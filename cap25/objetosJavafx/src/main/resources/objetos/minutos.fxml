@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" spacing="12"
+		fx:controller="objetos.ControladorMinutos">
+	<padding><Insets topRightBottomLeft="20"/></padding>
+	<Label text="Horas" labelFor="$horas"/>
+	<TextField fx:id="horas" prefColumnCount="12"/>
+	<HBox spacing="12" alignment="CENTER_LEFT">
+		<Button text="Convertir" onAction="#convertir"
+				defaultButton="true"/>
+		<Label fx:id="resultado" text="Escriba las horas"/>
+	</HBox>
+</VBox>

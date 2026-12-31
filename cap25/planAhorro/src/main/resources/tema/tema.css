@@ -1,0 +1,73 @@
+/* Colores de la identidad visual */
+.root {
+	-azul: #003366;
+	-naranja: #F28C28;
+	-fx-accent: -azul;
+	-fx-focus-color: -azul;
+	-fx-faint-focus-color: #00336622;
+	-fx-background-color: #EEF2F7;
+	-fx-font-size: 14px;
+}
+
+.cabecera { -fx-background-color: -azul; -fx-padding: 18 24; }
+.titulo { -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; }
+.lema { -fx-text-fill: #D6E0EB; }
+
+.tarjeta {
+	-fx-background-color: white;
+	-fx-background-radius: 14;
+	-fx-padding: 20;
+	-fx-effect: dropshadow(gaussian, #00336630, 14, 0, 0, 3);
+}
+.etiqueta { -fx-text-fill: -azul; -fx-font-weight: bold; }
+.valor { -fx-text-fill: -azul; -fx-font-size: 18px; -fx-font-weight: bold; }
+
+.dato, .destacado { -fx-background-radius: 12; -fx-padding: 12 16; }
+.dato { -fx-background-color: #E3ECF6; }
+.destacado { -fx-background-color: #FDE8D0; }
+.cifra { -fx-text-fill: -azul; -fx-font-size: 26px; -fx-font-weight: bold; }
+.leyenda { -fx-text-fill: #4B5563; }
+
+.principal {
+	-fx-background-color: -naranja;
+	-fx-background-radius: 10;
+	-fx-text-fill: -azul;
+	-fx-font-size: 16px;
+	-fx-font-weight: bold;
+	-fx-padding: 9 24;
+}
+.principal:hover { -fx-background-color: #F59F4C; }
+.principal:focused { -fx-border-color: -azul; -fx-border-radius: 10; }
+
+/* Campos blancos con las esquinas redondeadas */
+.text-field, .combo-box, .date-picker {
+	-fx-background-color: white;
+	-fx-background-radius: 7;
+	-fx-border-color: #B4C0CE;
+	-fx-border-radius: 7;
+}
+.text-field { -fx-padding: 8 12; }
+.combo-box { -fx-padding: 3 4; }
+.date-picker > .text-field { -fx-border-color: transparent; }
+.date-picker > .arrow-button { -fx-background-color: transparent; }
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+	-fx-border-color: -azul;
+}
+
+.aviso { -fx-text-fill: #B00020; -fx-font-size: 12px; }
+.erroneo { -fx-border-color: #B00020; }
+.check-box.erroneo { -fx-border-color: transparent; }
+
+/* Deslizadores y gráficos */
+.slider .track { -fx-background-color: #C9D6E4; -fx-pref-height: 6; }
+.slider .thumb { -fx-background-color: -naranja; -fx-padding: 9; }
+.slider:focused .thumb { -fx-background-color: -azul, -naranja;
+	-fx-background-insets: 0, 3; }
+.chart { -fx-padding: 4; }
+.chart-plot-background, .chart-legend { -fx-background-color: transparent; }
+.default-color0.chart-series-area-line { -fx-stroke: -naranja; }
+.default-color0.chart-series-area-fill { -fx-fill: #F7BD83; }
+.default-color1.chart-series-area-line { -fx-stroke: -azul; }
+.default-color1.chart-series-area-fill { -fx-fill: #4D759E; }
+.default-color0.chart-legend-item-symbol { -fx-background-color: -naranja; }
+.default-color1.chart-legend-item-symbol { -fx-background-color: -azul; }

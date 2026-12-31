@@ -1,0 +1,7 @@
+Panadería Sol;Arroz;40;2027-03-15
+Rosa Vera;Leche;12;2027-01-20
+Rosa Vera;arroz;10;2027-02-01
+Tienda Eva;Atún;quince;2027-08-30
+Luis Mora;Leche;-3;2027-01-25
+Luis Mora;Lenteja;8
+Tienda Eva;Lenteja;6;30/06/2027

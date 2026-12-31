@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+		fx:controller="inscripcion.ControladorFormulario">
+	<top>
+		<HBox spacing="18" alignment="CENTER_LEFT" styleClass="cabecera">
+			<SVGPath fill="#F28C28"
+				content="M24 6 L46 16 L24 26 L2 16 Z M11 24 V34 Q24 42 37 34
+					V24 L24 30 Z"/>
+			<VBox spacing="2">
+				<Label text="Inscríbase en el taller" styleClass="titulo"/>
+				<Label text="Programación con ventanas" styleClass="lema"/>
+			</VBox>
+		</HBox>
+	</top>
+	<center>
+		<VBox spacing="4" styleClass="tarjeta" prefWidth="400">
+			<BorderPane.margin><Insets topRightBottomLeft="20"/>
+			</BorderPane.margin>
+			<VBox spacing="4">
+				<Label styleClass="etiqueta" labelFor="$nombre"
+					text="Nombre"/>
+				<TextField fx:id="nombre"/>
+				<Label fx:id="avisoNombre" styleClass="aviso"/>
+			</VBox>
+			<VBox spacing="4">
+				<Label styleClass="etiqueta" labelFor="$correo"
+					text="Correo"/>
+				<TextField fx:id="correo"
+						promptText="nombre@dominio.com"/>
+				<Label fx:id="avisoCorreo" styleClass="aviso"/>
+			</VBox>
+			<VBox spacing="4">
+				<Label styleClass="etiqueta" labelFor="$nacimiento"
+					text="Fecha de nacimiento"/>
+				<DatePicker fx:id="nacimiento" maxWidth="Infinity"/>
+				<Label fx:id="avisoNacimiento" styleClass="aviso"/>
+			</VBox>
+			<VBox spacing="4">
+				<Label styleClass="etiqueta" labelFor="$modalidad"
+					text="Modalidad"/>
+				<ComboBox fx:id="modalidad" maxWidth="Infinity"/>
+				<Label fx:id="avisoModalidad" styleClass="aviso"/>
+			</VBox>
+			<CheckBox fx:id="normas" text="Acepto las normas del taller"/>
+			<Label fx:id="avisoNormas" styleClass="aviso"/>
+			<Button text="Inscribirme" onAction="#enviar"
+				defaultButton="true" maxWidth="Infinity"
+				styleClass="principal"/>
+		</VBox>
+	</center>
+</BorderPane>
