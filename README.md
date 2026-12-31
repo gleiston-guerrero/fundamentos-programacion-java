@@ -39,7 +39,7 @@ java -cp salida/cap23 PruebasServicioVentas
 ```
 
 - `cap19/errorCompilacionTipos` **no compila a propósito**: ilustra un error de compilación por incompatibilidad de tipos.
-- `cap23/proyectoDAOPostgres` y `cap23/proyectoSistema` necesitan el controlador JDBC de PostgreSQL en la ruta de clases (`java -cp ".;postgresql-42.7.4.jar" SistemaVentas` en Windows), la base de datos creada con el guion del Listado 23.2 (`cap23/inventario.sql`) y las variables de entorno `DB_USUARIO` y `DB_CLAVE`. Las pruebas `PruebasServicioVentas` se ejecutan sin base de datos, con `ProductoDAOMemoria`.
+- `cap23/proyectoDAOPostgres` y `cap23/proyectoSistema` necesitan el controlador JDBC de PostgreSQL en la ruta de clases (`java -cp ".;postgresql-42.7.15.jar" SistemaVentas` en Windows), la base de datos creada con el guion del Listado 23.2 (`cap23/inventario.sql`) y las variables de entorno `DB_USUARIO` y `DB_CLAVE`. Las pruebas `PruebasServicioVentas` se ejecutan sin base de datos, con `ProductoDAOMemoria`.
 - `cap24/prestamoEquipos` necesita el mismo controlador para ejecutarse, una base de datos llamada `prestamos` creada con `prestamos.sql` y las variables de entorno `PRESTAMOS_USUARIO` y `PRESTAMOS_CLAVE`. `cap24/conciliacionPagos` se ejecuta en su propia carpeta, donde están `facturas.csv` y `banco.csv`.
 - `cap17/lecturaArchivo` y `cap17/donacionesAlimentos` leen un archivo de texto (`notas.txt` y `donaciones.txt`) que está en su propia carpeta y deben ejecutarse desde ella. `cap15/tamanoCarpeta` mide una carpeta llamada `documentos`, que el lector crea o cambia por otra.
 - `cap17/propagacionExcepcion` termina con una excepción a propósito, para mostrar la traza de pila.
